@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Task Form</h1>
+<form th:action="@{/tasks/add}" th:object="${task}" method="post">
+
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
